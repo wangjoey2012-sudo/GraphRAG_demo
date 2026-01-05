@@ -1,0 +1,2 @@
+# GraphRAG_demo
+基于LlamaIndex和Neo4j的GraphRAG demo
